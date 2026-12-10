@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - G'aniels</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="imagen/LOGO.png" type="image/x-icon">
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-ganiels sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">G'aniels</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="nosotros.html">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="tienda.html">Tienda</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" aria-current="page" href="contactos.html">Contactos</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+
+        <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="noticias.html">Noticias</a>
+        </li>
+      </ul>
+       
+    </div>
+  </div>
+</nav>
+<section class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="titulo-productos">
+            NOVEDADES Y AVISOS G'ANIELS
+        </h2>
+        <p class="text-muted">
+            Mantente informado sobre nuestras promociones,
+            pedidos y novedades.
+        </p>
+    </div>
+    <div class="row g-4">
+
+        <div class="col-lg-7">
+            <h5 class="mb-3">Alertas categorizadas</h5> 
+            <ul class="nav nav-tabs">
+  <li class="nav-item">
+    <a class="nav-link active" data-bs-toggle="tab" href="#todas">Todas</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#exito">Exito</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#critico">Critico</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#aviso">Aviso</a>
+  </li>
+</ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active"
+                    id="todas">
+                    <div class="card">
+                        <div class="card-body">
+                            <h6>Registro completo de avisos</h6>
+                            <div class="alert alert-success">
+                                <strong>
+                                    <i class="bi bi-check-circle"></i>
+                                    ¡Éxito!
+                                </strong>
+                                Tu pedido ha sido registrado correctamente.
+                            </div>
+                            <div class="alert alert-danger">
+                                <strong>
+                                    <i class="bi bi-exclamation-triangle"></i>
+                                    ¡Crítico!
+                                </strong>
+                                Algunos envíos presentan retrasos.
+                            </div>
+                            <div class="alert alert-warning">
+                                <strong>
+                                    <i class="bi bi-info-circle"></i>
+                                    ¡Aviso!
+                                </strong>
+                                Nuevas prendas disponibles en nuestra tienda.
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ÉXITO -->
+                <div class="tab-pane fade" id="exito">
+
+                    <div class="alert alert-success">
+                        <strong>¡Éxito!</strong>
+                        Tu pedido ha sido registrado correctamente.
+                    </div>
+
+                </div>
+
+                <!-- CRÍTICO -->
+                <div class="tab-pane fade" id="critico">
+
+                    <div class="alert alert-danger">
+                        <strong>¡Crítico!</strong>
+                        Algunos envíos presentan retrasos.
+                    </div>
+
+                </div>
+
+                <!-- AVISO -->
+                <div class="tab-pane fade" id="aviso">
+
+                    <div class="alert alert-warning">
+                        <strong>¡Aviso!</strong>
+                        Nuevas prendas disponibles en nuestra tienda.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- COLUMNA DE NOVEDADES FRECUENTES -->
+        <div class="col-lg-5">
+
+            <h5 class="mb-3">Novedades frecuentes</h5>
+
+            <div class="accordion" id="acordeonNoticias">
+
+                <!-- PREGUNTA 1 -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#pregunta1">
+                            ¿Cuánto demora el envío?
+                        </button>
+                    </h2>
+
+                    <div id="pregunta1"
+                        class="accordion-collapse collapse show"
+                        data-bs-parent="#acordeonNoticias">
+
+                        <div class="accordion-body">
+                            El tiempo de entrega depende de la
+                            ubicación del cliente. Realizamos
+                            envíos a Lima Metropolitana y a nivel nacional.
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PREGUNTA 2 -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#pregunta2">
+                            ¿Cómo puedo conocer el estado de mi pedido?
+                        </button>
+                    </h2>
+
+                    <div id="pregunta2"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#acordeonNoticias">
+
+                        <div class="accordion-body">
+                            Puedes comunicarte con nuestra tienda
+                            para consultar el estado de tu pedido.
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PREGUNTA 3 -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#pregunta3">
+                            ¿Hay nuevas prendas disponibles?
+                        </button>
+                    </h2>
+
+                    <div id="pregunta3"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#acordeonNoticias">
+
+                        <div class="accordion-body">
+                            ¡Sí! Visita nuestra sección Tienda
+                            para conocer los modelos disponibles.
+                            <a href="tienda.html">Ver productos</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer-ganiels text-center py-4">
+    <div class="container">
+        <h4>G'aniels</h4>
+        <p>Tu estilo, nuestra inspiración.</p>
+        <p>Envíos a Lima Metropolitana y todo el Perú.</p>
+        <p class="mb-0">
+            2026 G'aniels - Todos los derechos reservados.
+        </p>
+    </div>
+
+    <div>
+      <ul class="redes">
+        <li><a href="https://x.com/jedijoggers" target="_blank"><i class="bi bi-twitter-x"></i></a></li>
+        <li><a href="https://www.facebook.com/p/Ganiels-MODA-Juvenil-2022-100064107549715/" target="_blank"><i class="bi bi-facebook"></i></a></li>
+        <li><a href="https://www.instagram.com/p/DMgsGk8sH_h/" target="_blank"><i class="bi bi-instagram"></i></a></li>
+        <li><a href="https://www.tiktok.com/@ganiels.urban" target="_blank"><i class="bi bi-tiktok"></i></a></li>
+     </ul>      
+    </div>
+
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>

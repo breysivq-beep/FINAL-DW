@@ -1,0 +1,215 @@
+.navbar-ganiels {
+    background-color: #28150a;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.navbar-ganiels .nav-link {
+    color: #F2F2F2;
+}
+
+.navbar-ganiels .nav-link:hover {
+    color: #D9BD9C;
+}
+.navbar-ganiels .nav-link.active {
+    border-bottom: 3px solid #D9BD9C;
+}
+.navbar-ganiels .navbar-brand {
+    color: rgb(215, 207, 207);
+    font-size: 32px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+}
+
+.carousel-item imagen {
+    height: 500px;
+    object-fit: cover;
+}
+.carousel-caption {
+    background-color: rgba(38, 38, 38, 0.65);
+    padding: 20px;
+    border-radius: 10px;
+}
+.carousel-caption h5 {
+    color: #F2F2F2;
+    font-weight: bold;
+}
+.carousel-caption p {
+    color: #bcb7b7;
+}
+@media (max-width: 768px) {
+    .carousel-item imagen {
+        height: 300px;
+    }
+}
+/*productos*/
+.productos {
+    background-color: #F2F2F2;
+}
+.productos h2 {
+    color: #28150a;
+    font-weight: bold;
+}
+.productos p {
+    color: #262626;
+}
+.productos .card {
+    border: none;
+    transition: transform 0.3s;
+}
+.productos .card:hover {
+    transform: translateY(-5px);
+}
+.productos .card-imagen-top {
+    height: 250px;
+    object-fit: cover;
+}
+.btn-ganiels {
+    background-color: #28150a;
+    color: #F2F2F2;
+}
+.btn-ganiels:hover {
+    background-color: #28150a;
+    color: #F2F2F2;
+}
+.conocenos {
+    background-color: #786249;
+}
+.conocenos h2 {
+    color: #28150a;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.conocenos p {
+    color: #262626;
+    text-align: justify;
+    line-height: 1.7;
+}
+.conocenos imagen {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+.footer-ganiels {
+    background-color: #28150a;
+    color: #F2F2F2;
+}
+.footer-ganiels h4 {
+    font-weight: bold;
+}
+/*pagina de nosotros */
+.nosotros {
+    background-color: #F2F2F2;
+}
+.nosotros h1,
+.nosotros h2 {
+    color: #28150a;
+    font-weight: bold;
+}
+.nosotros p {
+    color: #262626;
+    line-height: 1.8;
+    text-align: justify;
+}
+.mision-vision {
+    background-color: #786249;
+}
+.mision-vision .card {
+    border: none;
+    padding: 20px;
+}
+.mision-vision h3 {
+    color: #28150a;
+    font-weight: bold;
+}
+/*pagina de contacto */
+.pagina-contacto {
+    background-color: #F2F2F2;
+}
+.pagina-contacto h1 {
+    color: #28150a;
+    font-weight: bold;
+}
+.pagina-contacto h2 {
+    color: #28150a;
+    font-weight: bold;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.pagina-contacto p {
+    color: #262626;
+    line-height: 1.7;
+}
+/* INFORMACION */
+.informacion {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+}
+.informacion th {
+    color: #28150a;
+}
+.foto-contacto {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+.formulario {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+}
+.formulario .form-label {
+    color: #262626;
+    font-weight: bold;
+}
+.formulario .form-control,
+.formulario .form-select {
+    padding: 12px;
+    border-radius: 10px;
+}
+.formulario .form-control:focus,
+.formulario .form-select:focus {
+    border-color: #28150a;
+    box-shadow: 0 0 0 0.2rem rgba(115, 58, 25, 0.15);
+}
+.formulario .btn-ganiels {
+    background-color: #28150a;
+    color: #FFFFFF;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.formulario .btn-ganiels:hover {
+    background-color: #4d2611;
+    color: #FFFFFF;
+}
+.redes {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+.redes li a {
+    color: #F2F2F2;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.redes li a:hover {
+    color: #D9BD9C;
+    transform: scale(1.2);
+}
+html {
+    scroll-behavior: smooth;
+}
+.card img {
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.03);
+}

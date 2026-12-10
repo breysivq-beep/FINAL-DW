@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTOS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="imagen/LOGO.png" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-ganiels sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">G'aniels</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="nosotros.html">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="tienda.html">Tienda</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="contactos.html">Contactos</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" aria-current="page" href="blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" aria-current="page" href="noticias.html">Noticias</a>
+        </li>
+      </ul>
+       
+    </div>
+  </div>
+</nav>
+    <main class="pagina-contacto py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1>CONTÁCTANOS</h1>
+            <p>¿Tienes alguna consulta? Estamos para ayudarte.</p>
+        </div>
+        <div class="row g-4">
+            <section class="col-12 col-lg-4 informacion">
+                <h2>Información de contacto</h2>
+                <table class="table">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Tienda:</th>
+                            <td>G'aniels</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cobertura:</th>
+                            <td>Lima Metropolitana y todo el Perú</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Productos:</th>
+                            <td>Ropa urbana</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Número:</th>
+                            <td>936622522</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2>Horario de atención</h2>
+                <p>Las 24 horas del dia.</p>
+
+                <p><strong>Área de ventas:</strong><br>
+                    Atención para consultas y pedidos.</p>
+                <img src="imagen/tienda.jpg"
+                    alt="Tienda G'ANIELS"
+                    class="foto-contacto img-fluid rounded">
+            </section>
+            <section class="col-12 col-lg-8 formulario">
+                <h2>Escríbenos</h2>
+
+                <form action="#" method="get">
+                    <div class="row">
+                        <div class="col-12 col-md-6 mb-3">
+                            <label for="nombre" class="form-label">
+                                Nombres
+                            </label>
+                            <input type="text" class="form-control"
+                                id="nombre" name="nombre"
+                                placeholder="Ingresa tus nombres"
+                                required>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <label for="apellido" class="form-label">
+                                Apellidos
+                            </label>
+                            <input type="text" class="form-control"
+                                id="apellido" name="apellido"
+                                placeholder="Ingresa tus apellidos"
+                                required>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <label for="correo" class="form-label">
+                                Correo electrónico
+                            </label>
+                            <input type="email" class="form-control"
+                                id="correo" name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <label for="telefono" class="form-label">
+                                Teléfono
+                            </label>
+                            <input type="tel" class="form-control"
+                                id="telefono" name="telefono"
+                                placeholder="Ingresa tu teléfono"
+                                required>
+                        </div>
+                        <div class="col-12 mb-3">
+                            <label for="producto" class="form-label">
+                                Producto de interés
+                            </label>
+                            <select class="form-select"
+                                id="producto" name="producto" required>
+                                <option value="" selected disabled>
+                                    Selecciona una prenda
+                                </option>
+                                <option>Polos</option>
+                                <option>Casacas</option>
+                                <option>Joggers</option>
+                                <option>Shorts</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-3">
+                            <label for="mensaje" class="form-label">
+                                Mensaje
+                            </label>
+                            <textarea class="form-control"
+                                id="mensaje" name="mensaje"
+                                rows="4" maxlength="300"
+                                placeholder="Escribe tu consulta..."
+                                required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit"
+                                class="btn btn-ganiels w-100">
+                                Enviar consulta
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </div>
+
+</main>
+<footer class="footer-ganiels text-center py-4">
+    <div class="container">
+        <h4>G'aniels</h4>
+        <p>Tu estilo, nuestra inspiración.</p>
+        <p>Envíos a Lima Metropolitana y todo el Perú.</p>
+        <p class="mb-0">2026 G'aniels - Todos los derechos reservados.</p>
+    </div>
+     <div>
+        <ul class="redes">
+        <li><a href="https://x.com/jedijoggers" target="_blank"><i class="bi bi-twitter-x"></i></a></li>
+        <li><a href="https://www.facebook.com/p/Ganiels-MODA-Juvenil-2022-100064107549715/" target="_blank"><i class="bi bi-facebook"></i></a></li>
+        <li><a href="https://www.instagram.com/p/DMgsGk8sH_h/" target="_blank"><i class="bi bi-instagram"></i></a></li>
+        <li><a href="https://www.tiktok.com/@ganiels.urban" target="_blank"><i class="bi bi-tiktok"></i></a></li></ul>  
+    </div> 
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
